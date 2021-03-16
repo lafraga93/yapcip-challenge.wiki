@@ -1,1 +1,1 @@
-![diagrama](https://github.com/lafraga93/yapcip-challenge/blob/main/docs/db/assets/diagram.png)
+![diagrama](https://github.com/lafraga93/yapcip-challenge/blob/main/docs/assets/diagram.png)
