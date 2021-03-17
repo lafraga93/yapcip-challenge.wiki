@@ -8,11 +8,3 @@ O comando `app/Core/Console/Commands/DispatchTransactionNotifications.php` é re
 
 #### Despachando notificações represadas:
 `php /var/www/html/artisan notifications:transaction`
-
----
-
-##### Sugestões de melhoria:
-
-* Configurar CRONJOB e/ou execução via scheduller do prórprio framework utilizado
-* Utilizar um recurso de fila como RabbitMQ para gerenciar as notificações
-* Gerar log dos envios, bem como o conteúdo enviado
