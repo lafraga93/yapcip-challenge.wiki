@@ -78,11 +78,11 @@ curl -X POST \
 
 ###### Obs¹.: Esses são apenas alguns exemplos. Existe uma estrutura padrão de resposta, devendo apenas variar o seu conteúdo
 
-###### Obs¹.: O código de status estará sempre presente no cabeçalho da resposta de acordo com a ocorrência
+###### Obs².: O código de status estará sempre presente no cabeçalho da resposta de acordo com a ocorrência
 
 ---
 
-## Realizar rollback de um transação
+## Realizar rollback de uma transação
 
 `/transactions/reverse`
 
