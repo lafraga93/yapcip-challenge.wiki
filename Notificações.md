@@ -1,5 +1,3 @@
-### Notificações
-
 #### Fluxo:
 
 Quando uma transação é finalizada, o payload da notificação é persistido no banco de dados e fica represado até que seja processado pela rotina de envio de notificações
