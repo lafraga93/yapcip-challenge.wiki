@@ -1,5 +1,3 @@
-# Endpoints
-
 Observação: O prefixo de acesso é `/v1`. Por padrão a aplicação irá rodar na porta `9000`, portanto o endereço de consumo dos endpoints será: `http://localhost:9000/v1`
 
 ## Realizar transferências entre usuários
